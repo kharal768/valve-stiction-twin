@@ -1,0 +1,29 @@
+{
+  "upload_type": "software",
+  "title": "valve-stiction-twin: code for testing valve stiction estimates and a closed-loop digital twin against logged valve positions (HAI boiler testbed)",
+  "version": "1.0.0",
+  "creators": [
+    {"name": "Imran, Muhammad", "affiliation": "College of Management and Economics, Tianjin University"},
+    {"name": "Zaidi, Fatima Sehar", "affiliation": "Department of Biological and Environmental Science, University of Jyväskylä"}
+  ],
+  "description": "<p>Python code that reproduces the results, tables and figures of the paper <em>Testing valve stiction estimates and a closed-loop digital twin against logged valve positions in a boiler testbed</em> and its supplement, from the public HAI dataset.</p><p>The scripts identify He stick-slip parameters of the three control valves of HAI boiler P1 (LCV01 level, PCV01 pressure, FCV03 outflow) from logged valve positions; build and calibrate a closed-loop digital twin of the three interacting loops; design and test stiction compensators and controller retunes in the twin; compare OP/PV-only stiction methods with the position-referenced values; predict the effect of controller and valve changes between HAI releases; and check selected results on held-out recordings of releases 20.07, 21.03 and 22.04. A benchmark (tasks T1-T3 with splits and scoring) and unit tests are included.</p><p>The HAI data are not redistributed. data/manifest.json lists the files used with SHA-256 checksums, and code/prepare_data.py builds the data folder from a clone of the HAI repository at the commit given in the README.</p>",
+  "keywords": [
+    "valve stiction",
+    "digital twin",
+    "closed-loop identification",
+    "stiction compensation",
+    "control loop performance monitoring",
+    "benchmark data",
+    "HAI dataset",
+    "boiler testbed",
+    "process control",
+    "PI control"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "https://github.com/kharal768/valve-stiction-twin", "relation": "isSupplementTo", "resource_type": "software"},
+    {"identifier": "https://github.com/icsdataset/hai", "relation": "requires", "resource_type": "dataset"}
+  ]
+}
