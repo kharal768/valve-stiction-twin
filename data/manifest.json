@@ -1,0 +1,130 @@
+{
+ "raw/hai-train1.csv": {
+  "source": "hai-23.05/hai-train1.csv",
+  "sha256": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a"
+ },
+ "raw/hai-train2.csv": {
+  "source": "hai-23.05/hai-train2.csv",
+  "sha256": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56"
+ },
+ "raw/hai-train3.csv": {
+  "source": "hai-23.05/hai-train3.csv",
+  "sha256": "bfcec2dc05adea103e7491546b0e28268faaa26d3cc717d10f4595c94b81e85d"
+ },
+ "raw/hai-train4.csv": {
+  "source": "hai-23.05/hai-train4.csv",
+  "sha256": "56658c83657d42a65db982b864362e0d0ffeb96d1f7b357d5e76e3a5c522d940"
+ },
+ "raw/end-train1.csv": {
+  "source": "haiend-23.05/end-train1.csv",
+  "sha256": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476"
+ },
+ "test/hai-test1.csv": {
+  "source": "hai-23.05/hai-test1.csv",
+  "sha256": "78c7f1d4de1f2ab9ccc2f8c719f80f831033543adb0c81d0d78f84f40838d4be"
+ },
+ "test/hai-test2.csv": {
+  "source": "hai-23.05/hai-test2.csv",
+  "sha256": "b2b8dd295aefd87e39260fe43cb4c73ee86d6264b0ac4b0761e7efb0c2b545c3"
+ },
+ "test/label-test1.csv": {
+  "source": "hai-23.05/label-test1.csv",
+  "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc"
+ },
+ "test/label-test2.csv": {
+  "source": "hai-23.05/label-test2.csv",
+  "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92"
+ },
+ "raw_old/hai-21.03_train1.csv.gz": {
+  "source": "hai-21.03/train1.csv.gz",
+  "sha256": "fdd0162315b32817ba665e2cc8990eb09c47c4edc29683a86b11dc9df062b3a9"
+ },
+ "raw_old/hai-22.04_train1.csv": {
+  "source": "hai-22.04/train1.csv",
+  "sha256": "63383690ffc5344ba68a019c7000854a4d341a22d743ac035f5207072a197b33"
+ },
+ "raw_old/hai-22.04_train2.csv": {
+  "source": "hai-22.04/train2.csv",
+  "sha256": "f496991bbef4a6ef5881505aa242fe05cc500b4d5c4cea0d2cf1cf79e4e99285"
+ },
+ "repo/hai-20.07/train1.csv.gz": {
+  "source": "hai-20.07/train1.csv.gz",
+  "sha256": "376e8288a5e3cf69bc5c506f75d6fb9cebb30ff43326c60ed675ccea37700844"
+ },
+ "repo/hai-20.07/train2.csv.gz": {
+  "source": "hai-20.07/train2.csv.gz",
+  "sha256": "30caafaeba9736238fe746a780c0baf3aa71ee7bcf494fb3daf721128ad7fdde"
+ },
+ "repo/hai-21.03/train1.csv.gz": {
+  "source": "hai-21.03/train1.csv.gz",
+  "sha256": "fdd0162315b32817ba665e2cc8990eb09c47c4edc29683a86b11dc9df062b3a9"
+ },
+ "repo/hai-21.03/train2.csv.gz": {
+  "source": "hai-21.03/train2.csv.gz",
+  "sha256": "c330af06a24f5fe3df864dddc0e9cbbbfd27db2e005bd32dc8ab3eb2ab356337"
+ },
+ "repo/hai-21.03/train3.csv.gz": {
+  "source": "hai-21.03/train3.csv.gz",
+  "sha256": "de09120c617bad5f4f3cab86705137fe7ced4b1123fb67ffdf67fd645f3d1b8f"
+ },
+ "heldout/20.07/test1.csv.gz": {
+  "source": "hai-20.07/test1.csv.gz",
+  "sha256": "68cc18af44efcd756e9eaaa81790855836e8aee3f2ce9c4d9dd95a0ada36c2e4"
+ },
+ "heldout/20.07/test2.csv.gz": {
+  "source": "hai-20.07/test2.csv.gz",
+  "sha256": "427841d8240d5fa557fb28ed58da21bb93d0a3c2b30e43b82ab2d816330185e2"
+ },
+ "heldout/21.03/test1.csv.gz": {
+  "source": "hai-21.03/test1.csv.gz",
+  "sha256": "532de41bed372206941609d05b763958f59abecfd63c8c123649f823452e445e"
+ },
+ "heldout/21.03/test2.csv.gz": {
+  "source": "hai-21.03/test2.csv.gz",
+  "sha256": "c5572e0ed19906107ceb56c4b4f40e165153fc7ba87b3506230d53d2478c29bb"
+ },
+ "heldout/21.03/test3.csv.gz": {
+  "source": "hai-21.03/test3.csv.gz",
+  "sha256": "bff835894baff0c73871bc01ece4f5cf759d455a049e808b012128767420caaf"
+ },
+ "heldout/21.03/test4.csv.gz": {
+  "source": "hai-21.03/test4.csv.gz",
+  "sha256": "51380fd28fd985b94a10cae3d8b80926becb3af9f233f2d3a38ab8be9482a482"
+ },
+ "heldout/21.03/test5.csv.gz": {
+  "source": "hai-21.03/test5.csv.gz",
+  "sha256": "f0d59308b167ed95d0e81fb3e27c906682c9b21d3dba0ab4c4d696565df35179"
+ },
+ "heldout/22.04/test1.csv": {
+  "source": "hai-22.04/test1.csv",
+  "sha256": "19627f5dac40c3a5039e7468cfd6c6e4ccd37a85055671e8c349b6bce5f50ed1"
+ },
+ "heldout/22.04/test2.csv": {
+  "source": "hai-22.04/test2.csv",
+  "sha256": "b2ba5d6665deee1c86870a3970417b51a3e640a2cc18b9f8de2d6d8a21979923"
+ },
+ "heldout/22.04/test3.csv": {
+  "source": "hai-22.04/test3.csv",
+  "sha256": "f253f1c78a4a4654d843f8f670a24caa7a72ac91e4418b4505009822b3c55940"
+ },
+ "heldout/22.04/test4.csv": {
+  "source": "hai-22.04/test4.csv",
+  "sha256": "2d2e99ed3364d75d27ab84f0a6523496f7295decf363c90b8a1b9b84e1070376"
+ },
+ "heldout/22.04/train3.csv": {
+  "source": "hai-22.04/train3.csv",
+  "sha256": "4910c49dc07cce238e05c449972a30b7588139ef92d36067f32aadd820e63de7"
+ },
+ "heldout/22.04/train4.csv": {
+  "source": "hai-22.04/train4.csv",
+  "sha256": "81a1c3a8e1726c92c9253602b8628b72d0508a9c260ff21109433ad2b82687bf"
+ },
+ "heldout/22.04/train5.csv": {
+  "source": "hai-22.04/train5.csv",
+  "sha256": "298468467991e73689b61f3cd3975ca21685ef8ba5b5ced4d6a7874f304d9cf7"
+ },
+ "heldout/22.04/train6.csv": {
+  "source": "hai-22.04/train6.csv",
+  "sha256": "717b37b7b88b40885cb6994c9fe00d08a941ec0c3c73801e378f84e846ae35d4"
+ }
+}
