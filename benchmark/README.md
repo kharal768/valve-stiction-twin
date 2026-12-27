@@ -10,8 +10,9 @@ The raw HAI files are not redistributed; `../code/prepare_data.py` and `../code/
 | T3a out-of-sample prediction | releases 21.03 and 22.04, level IAE per 6-h window | mean abs relative error | calibrated twin 0.58; no-change twin 1.28 |
 | T3b recovery after interventions | 24 episodes in the 23.05 test files, 600 s from the measured state | median level RMSE; share better than tuned exponential return | calibrated twin 7.7 mm, 0.54; kappa=1 twin 7.0 mm, 0.38 |
 
-`reference/` holds the reference values (`T1_truth.csv`, `T2_plant.csv`, `T3a_plant.csv`, `T3b_baselines.csv`) and
-`reference_scores.json`; `reference_submissions/` holds the reference results in the submission format; `splits.json` lists
-files, windows and episodes. Regenerate with `python make_reference.py`; score a submission with `python score.py T2 my.csv`.
+`splits.json` lists files, windows and episodes. The reference files are not included in the repository: `python make_reference.py`,
+run in this folder, generates them from `../results/` (created by `../run_all.sh`). It writes `reference/` with the reference values
+(`T1_truth.csv`, `T2_plant.csv`, `T3a_plant.csv`, `T3b_baselines.csv`) and `reference_scores.json`, and `reference_submissions/` with
+the reference results in the submission format. Then score a submission with `python score.py T2 my.csv`.
 
 Note on T1 reference: the reference fs, fd are parameters of He's stick-slip model estimated from logged positions. A Karnopp force-balance valve fitted to the same positions has a static band of 0.70 % and a Coulomb band of 0.06 % (paper, Supplementary Table S1). Methods returning a different model's parameters should be mapped to He's model before scoring. Additional reference baselines (ellipse fitting, K-means moving window, default and tuned on file 1) are in reference/reference_scores.json.
