@@ -2,6 +2,9 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "valve-stiction-twin: code for testing valve stiction estimates and a closed-loop digital twin against logged valve positions (HAI boiler testbed)"
 version: 1.0.0
+doi: 10.5281/zenodo.25698614
+date-released: 2026-12-27
+repository-code: "https://github.com/kharal768/valve-stiction-twin"
 license: MIT
 type: software
 authors:

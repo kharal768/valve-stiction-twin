@@ -199,4 +199,6 @@ The code is released under the MIT License (see `LICENSE`). The HAI data are not
 
 ## Citation
 
-Please cite the paper when using this code. The citation and archive DOI will be added on publication.
+Please cite the paper when using this code; its citation will be added on publication. The code is archived on Zenodo (https://doi.org/10.5281/zenodo.25698614) and can be cited as
+
+> Imran, M., & Zaidi, F. S. (2026). valve-stiction-twin: code for testing valve stiction estimates and a closed-loop digital twin against logged valve positions (HAI boiler testbed) (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25698614
