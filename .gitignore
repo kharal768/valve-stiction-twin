@@ -1,0 +1,15 @@
+# Generated outputs
+results/
+figures/
+benchmark/reference/
+benchmark/reference_submissions/
+# Data (prepared locally with code/prepare_data.py); keep the checksum manifest
+data/*
+!data/manifest.json
+# Python and system files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.ipynb_checkpoints/
+.DS_Store

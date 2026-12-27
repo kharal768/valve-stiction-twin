@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "valve-stiction-twin: code for testing valve stiction estimates and a closed-loop digital twin against logged valve positions (HAI boiler testbed)"
+version: 1.0.0
+license: MIT
+type: software
+authors:
+  - family-names: Imran
+    given-names: Muhammad
+    affiliation: "College of Management and Economics, Tianjin University"
+  - family-names: Zaidi
+    given-names: Fatima Sehar
+    affiliation: "Department of Biological and Environmental Science, University of Jyväskylä"
+keywords:
+  - valve stiction
+  - digital twin
+  - closed-loop identification
+  - stiction compensation
+  - control loop performance monitoring
+  - HAI dataset
+abstract: >-
+  Code that reproduces the results, tables and figures of the paper
+  "Testing valve stiction estimates and a closed-loop digital twin against
+  logged valve positions in a boiler testbed" from the public HAI dataset:
+  He stick-slip identification of three control valves from logged
+  positions, a calibrated three-loop closed-loop digital twin, compensator
+  and retune tests, OP/PV stiction-method comparisons, and checks on held-out
+  recordings of earlier HAI releases.

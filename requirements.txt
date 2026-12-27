@@ -1,0 +1,12 @@
+# Versions pinned below are those stated in the paper's supplement and used to check this release.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+numba==0.68.1
+# Not pinned: no version is stated in the paper. The release was checked with
+# pyarrow 26.0.1, scikit-learn 1.9.1, PyWavelets 1.8.0 and pytest 9.1.1.
+pyarrow
+scikit-learn
+PyWavelets
+pytest
